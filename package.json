@@ -1,0 +1,13 @@
+{
+  "name": "ChatApp",
+  "version": "1.0.0",
+  "description": "React Native friends chatting app with Django backend",
+  "scripts": {
+    "dev": "concurrently \"npm --prefix backend run dev\" \"npm --prefix frontend start\"",
+    "backend": "npm --prefix backend run dev",
+    "frontend": "npm --prefix frontend start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.0"
+  }
+}
